@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.so
+*.np[yz]
+*.mp4
+*.log
+/data/
+/raw/
+MUJOCO_LOG.TXT
+/runs/
